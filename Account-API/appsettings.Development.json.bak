@@ -1,0 +1,20 @@
+{
+  "Logging": {
+    "LogLevel": {
+      "Default": "Information",
+      "Microsoft.AspNetCore": "Warning"
+    }
+  },
+  "ApiKey": "a3elm8z4dn40m2ecwhu8m2dgh37991sr",
+  "Audience": "erpproducts",
+  "Issuer": "billingsindia.com",
+  "Expiry": "6000",
+  "RefreshTokenExpiry": "4320",
+  "Jwt": {
+    "Key": "a3elm8z4dn40m2ecwhu8m2dgh37991sw"
+  },
+  "ConnectionStrings": {
+    "DefaultConnection": "Server=LAPTOP-81FFMGVG\\SQLEXPRESS;Database=account_db;Integrated Security=True;TrustServerCertificate=True;"
+  },
+  "AllowedHosts": "*"
+}
